@@ -96,6 +96,21 @@ When a performance issue affects execution, the optional
 [scheduling guide](resource-aware-execution.md) describes how to adjust
 concurrency while preserving required checks and service dependencies.
 
+### Design and review web UI/UX
+
+Use the [FP8 UI/UX Quality Checklist](https://fp8.co/articles/Establishing-Objective-Criteria-for-Good-Taste-in-Web-UI-UX)
+when designing, implementing, and reviewing web interfaces. Before building,
+identify the user's task and choose criteria that fit the affected flow, such as
+clear action hierarchy, consistent controls, keyboard access, or recovery from
+failed input. Use the project's design system and accessibility requirements to
+decide what the implementation needs to meet.
+
+In review, exercise the affected flow in the browser at relevant viewport sizes
+and capture evidence for findings. Connect each finding to the observed behavior,
+the affected state, and the impact on the user. Treat the article's layout,
+typography, and framework suggestions as guidance. Verify any standards or
+framework requirements against their primary sources when they affect a finding.
+
 ## 5. Reconcile and hand off
 
 Compare the final diff with the requested behavior, affected callers, and test

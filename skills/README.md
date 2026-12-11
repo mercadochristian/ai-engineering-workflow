@@ -12,6 +12,7 @@ needs, see the [engineering workflow](../docs/workflow.md) and the
 | [Project onboarding](project-onboarding/SKILL.md) | Finding owning sources, development commands, and verification boundaries | Map this repository for an upcoming API change. |
 | [Issue investigation](issue-investigation/SKILL.md) | Tracing a reported bug to a supported cause or a focused next check | Investigate why saving this form hangs. Keep the first pass read-only. |
 | [Behavior verification](behavior-verification/SKILL.md) | Checking changed behavior and reporting evidence and gaps | Verify this change against its acceptance criteria on the isolated local test target. |
+| [UI interaction polish](ui-interaction-polish/SKILL.md) | Improving the clarity of a specific interaction as its state changes | Review this booking form while it saves, fails, and retries. |
 | [QA test plan](qa-test-plan/SKILL.md) | Creating manual scenarios or reconciling supplied results against a plan | Draft a manual QA plan from this issue and diff. |
 | [Work context brief](work-context-brief/SKILL.md) | Reconstructing supported task state, decisions and pending work | Check whether this proposed action happened and identify the next supported step. |
 | [Work update](work-update/SKILL.md) | Drafting progress, blocker or handoff updates from evidence | Summarize these results with failed and unrun coverage visible. |
