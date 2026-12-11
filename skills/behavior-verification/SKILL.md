@@ -33,6 +33,9 @@ and failure or recovery behavior when the change creates a concrete risk.
 
 ## Check the relevant boundaries
 
+- When a field loses precision, check whether downstream consumers use it for
+  ordering, resuming from a saved position, or deduplication. If they do, verify
+  their behavior with distinct values that become equal at the new precision.
 - Automated tests establish the behavior of the boundary they exercise. Lint and
   type checks supplement behavioral evidence.
 - HTTP changes need meaningful status and response assertions, with an independent
