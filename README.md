@@ -64,6 +64,7 @@ The example is original synthetic code illustrating a testing technique. It is n
 - [Investigation record](templates/investigation-record.md): observations, hypotheses, causal evidence, and remaining uncertainty.
 - [Skill evaluation record](templates/skill-evaluation.md): comparable trials, observed behavior, and a bounded adoption decision.
 - [Tool handoff](templates/tool-handoff.md): ownership, current state, and receiver checks.
+- [Process context handoff](templates/process-context-handoff.md): effective leadership process, superseded guidance, conflicts, and task-specific authority.
 - [Task outcome](templates/task-outcome.md): observed quality, effort, and comparison limits.
 - [Coordination transition](templates/mode-transition.md): retain obligations when tools or coordination change.
 - [Portable risk-based Codex workflow](templates/codex-team-workflow.md): proportional Dev, QA, review, verification, and learning guidance.
