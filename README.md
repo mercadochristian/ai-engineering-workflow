@@ -21,6 +21,7 @@ Small tasks stay direct. Larger tasks use bounded ownership and one current reco
 | --- | --- |
 | How I approach a task | [Engineering workflow](docs/workflow.md) |
 | How Lauren Tan's talk shaped risk-based review and verification | [From “All Code Is Slop (Except Mine)” to a leaner workflow](docs/lauren-tan-workflow-takeaways.md) |
+| What the latest instruction-loading change actually does | [Interactive before-and-after diagram](docs/workflow-changes/index.html) |
 | A verification mistake and the correction | [Checking the actual caller](case-studies/01-verification-boundaries.md) |
 | A test failure after a permission change | [Making test preconditions explicit](case-studies/02-explicit-permissions.md) |
 | Keeping work coherent across sessions | [Resuming from a verified checkpoint](case-studies/03-context-continuity.md) |

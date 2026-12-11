@@ -15,6 +15,11 @@ The tests establish their own actors, permissions, and documents. They cover
 capability OFF and ON, ownership, a lock restriction, administrator behavior,
 unknown-role denial, and isolation between independently constructed actors.
 
+The [skill evaluation guide](../docs/skill-evaluation.md#prepare-a-bounded-synthetic-trial)
+uses this example to prepare matched verification tasks outside the repository.
+Those fixtures support agent evaluation; generating them does not establish that
+an agent followed the workflow or improved its results.
+
 ```sh
 python3 -B -m unittest discover -s tests -v
 ```
