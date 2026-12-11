@@ -16,10 +16,10 @@ LINK = re.compile(r"\[[^\]]*\]\(([^\s)]+)\)")
 
 def main() -> int:
     errors = []
-    files = sorted(ROOT.rglob("*.md"))
+    files = sorted(
+        path for path in ROOT.rglob("*.md") if ".git" not in path.relative_to(ROOT).parts
+    )
     for path in files:
-        if ".git" in path.relative_to(ROOT).parts:
-            continue
         content = path.read_text(encoding="utf-8")
         name = path.relative_to(ROOT)
         if not content.endswith("\n"):
