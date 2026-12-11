@@ -37,6 +37,10 @@ expression from the [Beans asset guide](assets/README.md) that fits the moment.
 - Run `python3 -B -m unittest discover -s tests -v` and
   `python3 -B scripts/check_docs.py` before handoff.
 - Report actual checks and gaps. Do not equate passing tests with production success.
+- After creating an MR or pushing commits to an existing MR, follow the review
+  loop in docs/workflow.md: review the current diff and feedback, address valid
+  concerns, rerun affected checks, and review each authorized update again.
+  Report unresolved findings and pending checks; preserve commit/push authority.
 - Keep small tasks direct. For work spanning sessions, reuse one private checkpoint
   and verify current files and Git state before resuming.
 - Never place private checkpoints or original source evidence in this repository.

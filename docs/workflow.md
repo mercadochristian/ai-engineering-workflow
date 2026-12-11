@@ -103,6 +103,25 @@ setup. Report what changed, the target and checks, observed results, and limits.
 Separate implementation readiness from acceptance completion. Publishing is a
 separate authorized action.
 
+### Review after creating or updating an MR
+
+After creating a merge request (MR / pull request), or pushing commits to an
+existing one, review it again before handing off. Use the current MR head and
+target branch: inspect the complete diff, the newly pushed changes, reviewer
+comments, unresolved threads, and available automated review and CI results.
+Earlier approval does not establish that the updated candidate is ready.
+
+Address valid concerns within the authorized scope, rerun affected checks, and
+review the resulting diff again. If a finding needs no change, record the reason
+and supporting evidence in the handoff. Keep unresolved concerns, pending checks,
+and unavailable reviews visible; do not describe them as passed or resolved.
+
+Each authorized push starts another review pass. Continue until no actionable
+findings remain and required checks pass, or report the concrete blocker.
+Preserve independent review requirements and distinguish self-review from a
+separate assessment. Creating an MR does not authorize later commits, pushes,
+review replies, or thread resolution; follow the user's existing authorization.
+
 For work that spans sessions, update one private checkpoint with current state and
 the next action. On resume, verify the branch, files, and evidence before relying
 on it. The [checkpoint template](../templates/checkpoint.md) supports that record.
