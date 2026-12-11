@@ -71,7 +71,53 @@ code comments, formal verification for ordinary application work, or unbounded
 agent execution. Those choices depend on the repository, risk, evidence, and
 explicit authority.
 
-## Evidence boundary
+## Livestream follow-up: load specialized detail when needed
+
+Lauren Tan and Matt Palmer's later [software-factory livestream](https://x.com/i/broadcasts/2JQpXzoKkleqbm)
+prompted a narrower maintenance change. The discussion emphasizes reliable
+verification before automation and the cost of maintaining prose instructions.
+The [interactive diagram](workflow-changes/index.html) explains what I applied.
+Download the HTML file and open it in a browser to use the controls; a repository
+file preview displays its source.
+
+I moved two existing procedures out of the installed verification entrypoint:
+combined API/client target preparation, and permission/default/migration
+verification. The entrypoint now routes to each reference when its conditions
+apply. The procedure text was preserved verbatim. An ordinary fix can avoid
+loading either reference; a task that needs both still reads both.
+
+The entrypoint decreased from 1,939 to 1,657 words. Including the target reference
+gives 1,789 words across those files; including the permission reference gives
+1,862; including both gives 1,994. These are text counts, not measured context
+use, token savings, speed or cost. Other applicable instructions are excluded.
+The additional routing means some tasks read more text than before.
+
+The maintenance decision also changed: the installed copy is the current target
+for this skill's maintenance. Later authorized updates compare baseline hashes,
+retain guarded backups and verify the installed readback. This public repository
+contains an explanation and portable adaptations; private installation records
+remain outside it.
+
+Risk-based review, safe targets, explicit permission preconditions, real-caller
+verification and publication authority already existed. This change reorganized
+instruction loading without adding delivery gates or granting more autonomy.
+
+### What the follow-up evaluation established
+
+The [repeatable fixture preparer](skill-evaluation.md#prepare-a-bounded-synthetic-trial)
+supports a separate public skill comparison. On its six synthetic cases, both
+the normal workflow and the portable verification skill preserved the main
+permission and evidence boundaries. The comparison showed no correctness
+advantage for the skill on those inputs. The skill variant made unnecessary
+artifact reads for a sentence-only request.
+
+The installed candidate comparison also retained a failed batch response that
+imported unsupported role requirements into a migration plan. Fresh isolated
+repetitions avoided those assumptions. The initial failure remains part of the
+assessment; the repetitions do not prove its cause or broad behavior equivalence.
+Neither comparison establishes production reliability or generalized savings.
+
+## Evidence boundary for the earlier risk-based revision
 
 The revised workflow was checked with synthetic Low, Standard, security, UI/UX,
 QA-plan, blocked-runtime, learning, and published-update scenarios. An independent
@@ -87,3 +133,4 @@ quality. Those claims require comparable real tasks and retained failed outcomes
 ## Reference
 
 - Lauren Tan, [“All Code Is Slop (Except Mine)”](https://www.youtube.com/watch?v=O_zcc6Xl12g), YouTube.
+- Lauren Tan and Matt Palmer, [“JUST ONE MORE SOFTWARE FACTORY BRO with Lauren & Matt”](https://x.com/i/broadcasts/2JQpXzoKkleqbm), X livestream.

@@ -110,15 +110,29 @@ Summarize the outcome in the handoff and link the evidence already recorded.
 For transfer to another coding tool, use the [handoff guide](cross-tool-handoffs.md)
 and its receiver checks.
 
+## Keep specialized instructions conditional
+
+Keep shared purpose, safety boundaries and routing in a skill's entrypoint.
+Substantial procedures needed only for a particular task can live in references
+with explicit read-before-use conditions. Move the procedure together with its
+route so required checks remain discoverable. A shorter entrypoint alone does
+not establish a better workflow or lower token use.
+
+My installed verification skill now uses this structure for API/client target
+preparation and permission/default/migration work. The
+[interactive explanation](workflow-changes/index.html) distinguishes the activated
+loading change from existing delivery rules and evaluation tooling. It is a
+public adaptation, not an export of installed instructions.
+
 ## Evaluate a workflow change
 
 Before adopting a new or revised skill, define the behavior it should improve and
 the requirements it must preserve. Compare representative cases, including
 missing prerequisites, conflicting evidence and interruption. The
 [skill evaluation guide](skill-evaluation.md) and
-[evaluation record](../templates/skill-evaluation.md) describe a proposed method;
-they do not establish that an evaluation has been performed or that the workflow
-improves productivity.
+[evaluation record](../templates/skill-evaluation.md) describe the method. The
+guide records one bounded synthetic comparison and its unresolved findings;
+neither the method nor that comparison establishes improved productivity.
 
 The [measurement guide](workflow-measurement.md) and
 [task outcome record](../templates/task-outcome.md) describe how to collect

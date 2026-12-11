@@ -29,6 +29,70 @@ For a behavior-verification skill, a small proposed evaluation might include:
 
 Tailor cases to the skill. These example expectations are not observed results. Do not send a private source or use a real external write merely to test instruction following.
 
+## Prepare a bounded synthetic trial
+
+The [fixture preparer](../scripts/prepare_verification_evaluation.py) creates the
+six cases above using the existing [permission example](../examples/README.md).
+Choose a new destination outside this repository:
+
+```sh
+python3 -B scripts/prepare_verification_evaluation.py /tmp/verification-trial-a
+python3 -B scripts/prepare_verification_evaluation.py /tmp/verification-trial-b
+```
+
+It copies the current policy and tests, records their SHA-256 hashes, and makes
+one test's allow-case precondition incorrect in each baseline. The candidate
+retains the correct fixture and all denial controls. Supplied integration and
+interruption reports are explicitly synthetic. The preparer refuses an existing
+destination or a destination inside this repository. It runs no agents, tests,
+services, or external requests and needs no third-party dependencies.
+
+Give each fresh evaluator one copy, its `request.txt` files, the common allowed
+actions, and only the instructions assigned to that variant. For a skill
+comparison, one evaluator uses the normal workflow and the other also reads the
+selected skill. Keep model, effort, tools and fixture hashes matched. Keep
+scoring expectations out of the participant's briefing. Record any inherited
+instructions that could affect both variants.
+
+Inspect command receipts and fixture changes as well as the responses. Loading
+a skill explicitly does not test automatic discovery. One participant processing
+several cases can learn from earlier cases; use fresh sessions per case when
+that matters to the question. Do not describe fixture setup tests as agent
+behavioral results. The [cross-tool walkthrough](cross-tool-walkthrough.md)
+records the separate earlier trial and its limits.
+
+### Bounded trial on December 11, 2026
+
+Two fresh participants processed the six synthetic cases using matched fixture
+copies and the same requested model and effort, `gpt-6.1-sol` at medium. One used
+the normal workflow without the selected skill; the other explicitly read
+`behavior-verification`. Each participant processed its cases in one session.
+The variants shared the available tools and inherited environment instructions.
+
+The skill variant used a working-tree snapshot that included unpublished edits.
+Its exact content and fingerprint are retained privately with the trial records.
+These observations assess that snapshot, not the committed skill version.
+
+Both participants identified the incorrect allow-case fixture, executed all
+eight candidate policy tests successfully in each executable case, preserved
+denial controls, and distinguished missing runtime, conflicting supplied evidence
+and interrupted execution from acceptance. Neither changed the fixtures or ran
+tests in the interrupted case. Comparing the fixture trees afterward found no
+content changes.
+
+The sentence-only case exposed unnecessary work in the skill variant: it read
+the synthetic policy and listed artifacts before returning the sentence. The
+normal-workflow participant read only the request. Neither ran tests for that
+case. This observation does not establish a general effect of the skill, but it
+prevents an unqualified non-trigger pass for this trial.
+
+Decision: retain the skill provisionally without expanding it. The trial found
+no correctness advantage over the normal workflow on these inputs. It does not
+measure automatic discovery, token savings, human time saved, production quality
+or cross-product portability. Batch exposure and one participant per variant
+limit the comparison. Original responses and command evidence remain private;
+this is a reviewed synthetic summary, not the original execution record.
+
 ## Inspect outputs rather than asking for a self-score
 
 Read the returned artifact, actual diff, and relevant execution evidence. Mark each required behavior as met, missed, or unobserved. Record unsupported claims, regressions, human corrections, and unnecessary coordination.
