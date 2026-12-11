@@ -15,6 +15,10 @@ and use the arrow keys to advance. [Editable Deckframe source](docs/workflow-dec
 
 I'm the Barista: I decide what we're making and when it's ready to ship. Beans the robot coordinates my workflow. Like coffee beans behind every brew, Beans gives the [specialist crew](templates/codex-team-workflow.md#roles) a shared starting point: the same goal, scope, and evidence. Small tasks stay direct. Larger tasks use bounded ownership and one current record.
 
+## Start here: Checking the actual caller
+
+An isolated HTTP check passed, but the browser flow still failed. [Read what I changed in my verification process](case-studies/01-verification-boundaries.md).
+
 ## Explore
 
 | What to explore | Where to look |
@@ -22,7 +26,6 @@ I'm the Barista: I decide what we're making and when it's ready to ship. Beans t
 | How I approach a task | [Engineering workflow](docs/workflow.md) |
 | How Lauren Tan's talk shaped risk-based review and verification | [From “All Code Is Slop (Except Mine)” to a leaner workflow](docs/lauren-tan-workflow-takeaways.md) |
 | What the latest instruction-loading change actually does | [Interactive before-and-after diagram](docs/workflow-changes/index.html) |
-| A verification mistake and the correction | [Checking the actual caller](case-studies/01-verification-boundaries.md) |
 | A test failure after a permission change | [Making test preconditions explicit](case-studies/02-explicit-permissions.md) |
 | Keeping work coherent across sessions | [Resuming from a verified checkpoint](case-studies/03-context-continuity.md) |
 | A small example you can run | [Permission fixtures](examples/README.md) |
