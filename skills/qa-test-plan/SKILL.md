@@ -39,7 +39,9 @@ regression risks. Include boundaries, permissions, persistence, and failure or
 recovery paths where the change gives a concrete reason. Let requirements set the
 number of cases; do not cap coverage or add speculative cases to fill a quota.
 
-Separate roles or states when their setup, actions, or expected outcomes differ.
+Group variants with the same steps and outcome. Split roles or states when
+setup, actions or expectations differ. Avoid a full role matrix when access
+rules and their callers are unchanged.
 For permission checks, make allowed and denied preconditions explicit, including
 grants, ownership, and relevant restrictions. Do not rely on incidental seeded
 permissions. Compare each mode against an independent expectation; matching
@@ -88,6 +90,15 @@ End with a Final QA Status stating pending, passed, failed, blocked, or unverifi
 coverage. A fresh plan uses Pending throughout and does not imply tests ran.
 Deliver in the conversation unless a file or other destination was requested.
 Posting to an external system requires applicable authorization.
+
+## Review changes to the plan
+
+Get the owner's plan approval before creating acceptance tests, preparing
+fixtures or running cases. Confirm execution authority separately. Reuse both
+within their scope. If an expected outcome changes, flag the affected cases
+for approval and continue unaffected authorized work. Record failures as
+observed. A locator correction that preserves the scenario needs a rerun,
+without a new plan approval.
 
 ## Update results only from evidence
 

@@ -10,7 +10,15 @@ hold. Identify scope, constraints, and a way to observe success. Clarify a mater
 decision; resolve routine implementation details through the existing project.
 
 Separate investigation, planning, implementation, testing, and publication
-authority. A request for a test plan does not authorize running destructive tests.
+authority. A request for a QA plan ends with the plan. I review it before anyone
+writes acceptance tests, creates fixtures or runs cases. Execution also needs
+authorization. If I change one expectation, the team can continue unaffected
+cases under the original approval.
+
+I keep the agreed work in order in chat. A correction changes the affected item
+immediately. A new request joins the queue unless I change priorities or cancel
+something. When a check is blocked, Beans keeps it open and continues independent
+work. If several decisions need my input, I take the hardest to reverse first.
 
 ## 2. Inspect the owning source
 
@@ -59,6 +67,16 @@ and obtain independent review when available. Disclose when that review is missi
 Trace one real response through its actual caller early in a change that spans
 boundaries. Then cover the relevant success, failure, restriction, and recovery
 cases. Establish test preconditions explicitly and verify the target is safe.
+
+Before a write, I match the branch, revision and local edits to the code the
+running service actually loads. I check the database, account, seed scripts and
+external substitutes. I reuse running project containers. Creating one, even
+indirectly through a test script, needs my explicit instruction.
+
+For permission, default or migration changes, I list the callers before planning
+the fix. I define who should succeed and who should be denied, how to isolate the
+records and how to recover from a failed setup. I check fresh seeds separately
+from existing records and include unaffected roles when their access is at risk.
 
 Match the conclusion to the method:
 
@@ -111,12 +129,24 @@ the affected state, and the impact on the user. Treat the article's layout,
 typography, and framework suggestions as guidance. Verify any standards or
 framework requirements against their primary sources when they affect a finding.
 
+For material layout, interaction or accessibility changes, an independent
+reviewer exercises the flow. A copy edit gets a focused browser check. I include
+screenshots in the private handoff with the route, state, viewport, target and
+tested revision plus relevant local edits. If safe capture is unavailable, I
+mark visual evidence blocked and say what is missing.
+
 ## 5. Reconcile and hand off
 
 Compare the final diff with the requested behavior, affected callers, and test
 setup. Report what changed, the target and checks, observed results, and limits.
 Separate implementation readiness from acceptance completion. Publishing is a
-separate authorized action.
+separate authorized action. Before committing, I check both author and
+committer. Before pushing, I check the effective destination and the account
+authenticated on that transport. I verify the API account separately for a
+repository write. I stop if any identity is wrong or unknown.
+
+End with the next action, who owns it and what they need. If all agreed work
+and checks are complete, say that the queue is clear.
 
 ### Review after creating or updating an MR
 

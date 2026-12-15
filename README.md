@@ -23,6 +23,7 @@ An isolated HTTP check passed, but the browser flow still failed. [Read what I c
 
 | What to explore | Where to look |
 | --- | --- |
+| What changed in the workflow and why | [Workflow changelog](docs/workflow-changelog.md) |
 | How I approach a task | [Engineering workflow](docs/workflow.md) |
 | How Lauren Tan's talk shaped risk-based review and verification | [From “All Code Is Slop (Except Mine)” to a leaner workflow](docs/lauren-tan-workflow-takeaways.md) |
 | What the latest instruction-loading change actually does | [Interactive before-and-after diagram](docs/workflow-changes/index.html) |
@@ -41,7 +42,7 @@ An isolated HTTP check passed, but the browser flow still failed. [Read what I c
 
 - **Verify a real caller early.** A successful isolated request can miss a failure in the actual page flow.
 - **Make test setup explicit.** A success test must establish its required permissions rather than inherit them accidentally.
-- **Keep one checkpoint per task.** Resume by checking current source and working-tree state, then update the same checkpoint.
+- **Keep unfinished work visible.** Track small tasks in chat. When work spans sessions, verify the source and working tree before updating the same private checkpoint.
 - **Separate evidence boundaries.** A unit test, an HTTP response, a browser interaction, and a deployed integration prove different things.
 - **Keep uncertainty visible.** A blocked integration remains blocked even when local checks pass.
 - **Match process to risk.** Keep small changes direct, add independent review where the changed boundary warrants it, and prefer executable safeguards over more standing prose.

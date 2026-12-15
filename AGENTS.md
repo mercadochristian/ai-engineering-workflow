@@ -41,6 +41,12 @@ expression from the [Beans asset guide](assets/README.md) that fits the moment.
   loop in docs/workflow.md: review the current diff and feedback, address valid
   concerns, rerun affected checks, and review each authorized update again.
   Report unresolved findings and pending checks; preserve commit/push authority.
+- Keep agreed work in order. Apply corrections to the affected item and retain
+  pending checks. Continue independent work when another item is blocked.
+- Before an authorized commit, verify author and committer against the project
+  identity. Before pushing, check the effective push URL and authenticated
+  transport account. Stop on a mismatch or an unverifiable identity.
+- End handoffs with the next action, owner and prerequisite. Say when none remain.
 - Keep small tasks direct. For work spanning sessions, reuse one private checkpoint
   and verify current files and Git state before resuming.
 - Never place private checkpoints or original source evidence in this repository.

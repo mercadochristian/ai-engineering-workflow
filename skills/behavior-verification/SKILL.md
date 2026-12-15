@@ -62,7 +62,15 @@ state. Do not duplicate equivalent suites without a reason.
 Before writes, verify the actual checkout or mount, target database, supported
 authentication, fixtures, and substitutes for external effects. A local address or
 test filename is insufficient. Inspect setup scripts for resets and shared-state
-changes. Use owned disposable records and clean up only those records.
+changes. Use scoped synthetic test records and clean up only those records.
+Match local edits as well as the revision to the served client and mounted code.
+Inspect test commands for indirect container creation. Reuse running project
+containers and require explicit authorization for new ones.
+
+For permission, default or migration changes, inventory callers before planning
+or editing. Define allowed and denied preconditions, isolated setup and recovery
+after partial failure. Check fresh seeds, existing records and relevant
+unaffected roles against the intended rules.
 
 Test execution does not by itself authorize destructive resets, shared queue
 draining, account changes, authentication bypasses, or live provider effects.
@@ -74,9 +82,11 @@ If a prerequisite blocks a method, mark affected cases BLOCKED, state what is
 missing, and continue independent safe checks. Do not change application behavior
 or weaken an assertion merely to make a harness pass.
 
-For requested screenshots or recordings, check the captured result for visible
-errors, missing steps, and sensitive data before delivery. Identify the source
-version; later UI changes invalidate affected captures.
+For visual sign-off, exercise the actual page at relevant viewport sizes.
+Include safe screenshots in the private handoff with route, state, viewport,
+target, revision and relevant local edits. Check captures for errors and private
+data. If safe capture is unavailable, mark visual evidence BLOCKED and name the
+missing prerequisite. Refresh affected captures after UI changes.
 
 ## Resolve failures and reuse evidence
 

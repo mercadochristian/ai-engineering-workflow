@@ -16,6 +16,14 @@ publication, configuration, or external-write authority.
 - **Full:** complete Dev, then enter QA without collapsing either mode's gates.
 - **Investigation, plan, review, or comment only:** perform only that scope.
 
+## Keep the agreed work in order
+
+Beans tracks the current item, later requests and required checks in chat.
+Apply corrections before completing the affected item. Preserve the order unless
+the owner changes it. Keep blocked checks open while independent work continues.
+For a handoff, name the next action, owner and prerequisite, or state that the
+queue is clear. Recheck the working tree and evidence when resuming.
+
 ## Match process to risk
 
 Classify risk from affected behavior and boundaries, not ticket labels or line
@@ -59,6 +67,18 @@ actions. Keep writers disjoint, avoid nested delegation, and preserve others'
 work. Use the target environment's supported models; never claim or silently
 substitute a model or effort setting without verifying it.
 
+### Assign people and models
+
+In my setup Beans coordinates at most two active specialists. One worker owns
+browser actions against shared application state. Schedule other checks later
+when they depend on that worker. The author cannot supply the independent review.
+
+I start routine coordination and implementation at medium reasoning effort.
+I use high effort for complex investigations, changes across repositories and
+independent code or security review. A trial for Beans leaves specialist settings
+alone. Announce an escalation and report when the requested setting is unavailable.
+Adapt these choices to the host and obtain approval before changing defaults.
+
 ## Dev workflow
 
 1. Read the request, repository instructions, current implementation, affected
@@ -89,8 +109,9 @@ authorize acceptance QA.
 
 1. Derive coverage from the agreed criteria and actual candidate, including
    relevant success, denial, boundary, failure, recovery, and regression paths.
-2. Present the plan and explicit preconditions to the task owner. A plan does not
-   authorize fixture creation or execution.
+2. Get the owner's approval of the plan and preconditions before writing
+   acceptance tests, creating fixtures or running cases. Seek fresh approval
+   for changed scope or expectations. Keep unaffected approvals in force.
 3. After execution authorization, prepare safe scoped data and run the approved
    coverage using the project's verified runner and target.
 4. Report PASS, FAIL, BLOCKED, and NOT RUN separately with evidence. Compare an
@@ -132,6 +153,12 @@ separate. Do not create automatic memory, tracking, or retrospective work.
   does not substitute for runtime or visual evidence.
 - Do not install dependencies, start services, change shared data, bypass auth, or
   exercise live external effects without applicable authorization.
+- Verify that the running application serves the intended revision and local
+  edits. Inspect setup scripts and reuse existing project containers. Ask before
+  creating containers, including temporary ones started by test commands.
+- Check the author and committer before committing. Verify the effective push
+  URL and transport account before pushing, and the API identity before external
+  writes. Stop if the target or account cannot be confirmed.
 - Keep credentials, private evidence, and employer or customer material out of
   public artifacts.
 - Keep one durable checkpoint only when continuity needs it; routine progress stays

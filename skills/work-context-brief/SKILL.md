@@ -33,6 +33,11 @@ created records; upload acceptance is not completed deployment. Local tests do
 not prove deployed behavior. Preserve corrections, incomplete execution and the
 identity/status of an operation whose outcome is uncertain.
 
+Recover the agreed order of work. Apply corrections to the affected item and
+retain earlier obligations unless explicitly cancelled or superseded. Identify
+the next action, its owner and any missing decision or prerequisite. A blocked
+check stays pending even when later work has finished.
+
 For a simulation or fresh-start exercise, keep the assumed state explicitly
 separate from real history. Never import historical approvals or test results
 into the simulated starting point or report its reset as a live issue change.

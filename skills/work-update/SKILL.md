@@ -47,6 +47,10 @@ useful for a standup. Include relevant links without reproducing an audit log.
 Keep qualifications beside the claim, such as local checks passed with live
 validation unrun. A fresh task with no progress should say so plainly.
 
+For a handoff, name who owns the next action and what must happen first.
+If ownership is unknown, say so. State that the queue is clear only when
+all agreed work and required checks are complete.
+
 Label an entire simulated update and its selected scenario. Treat fictional
 milestones as assumptions, not actual contributions or live task state. A final
 simulation step does not establish implementation, QA approval or release.
